@@ -7,6 +7,7 @@ const CONFIG = {
   PAGES: [                      // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
 
      { id: "ta2901", name: "Mood Movie Finder" },
+     { id: "lehai26", name: "영화 plus one 페이지" }
 
   ]
 };
